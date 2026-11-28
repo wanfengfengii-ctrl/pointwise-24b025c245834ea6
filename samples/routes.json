@@ -1,0 +1,11 @@
+[
+  {"route_id": "harbor", "name": "海港短线", "exhibits": [
+    {"exhibit_id": "gate", "name": "门楼"},
+    {"exhibit_id": "ferry", "name": "渡口"}
+  ]},
+  {"route_id": "harbor-long", "name": "海港长线", "exhibits": [
+    {"exhibit_id": "east-gate", "name": "门楼"},
+    {"exhibit_id": "old-ferry", "name": "旧渡口"},
+    {"exhibit_id": "tides", "name": "潮汐"}
+  ]}
+]

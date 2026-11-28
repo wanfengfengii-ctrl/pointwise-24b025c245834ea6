@@ -1,0 +1,26 @@
+{
+  "visit_id": "morning-visit",
+  "tracks": {
+    "harbor": {
+      "zh": [
+        {"exhibit_id": "gate", "recording_id": "gate-zh", "revision": "r1", "duration_ms": 1300, "title": "门楼讲解"},
+        {"exhibit_id": "ferry", "recording_id": "ferry-zh", "revision": "r1", "duration_ms": 700, "title": "渡口讲解"}
+      ],
+      "en": [
+        {"exhibit_id": "gate", "recording_id": "gate-en", "revision": "r1", "duration_ms": 1800, "title": "The gate"},
+        {"exhibit_id": "ferry", "recording_id": "ferry-en", "revision": "r1", "duration_ms": 1000, "title": "The landing"}
+      ]
+    },
+    "harbor-long": {
+      "zh": [
+        {"exhibit_id": "east-gate", "recording_id": "east-gate-zh", "revision": "r1", "duration_ms": 900, "title": "门楼讲解"},
+        {"exhibit_id": "old-ferry", "recording_id": "old-ferry-zh", "revision": "r1", "duration_ms": 600, "title": "旧渡口讲解"},
+        {"exhibit_id": "tides", "recording_id": "tides-zh", "revision": "r1", "duration_ms": 1100, "title": "潮汐讲解"}
+      ]
+    }
+  },
+  "gate_revision": {
+    "exhibit_id": "gate", "recording_id": "gate-zh", "revision": "r2", "language": "zh",
+    "duration_ms": 1600, "title": "门楼讲解"
+  }
+}
